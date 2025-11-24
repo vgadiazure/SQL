@@ -1,0 +1,74 @@
+𝗙𝗿𝗲𝗲 𝗟𝗶𝘃𝗲 𝗦𝗤𝗟 𝗰𝗹𝗮𝘀𝘀𝗲𝘀 -𝗦𝗲𝘀𝘀𝗶𝗼𝗻 1:
+https://www.youtube.com/watch?v=E51fAAKYOTE
+
+SQL:
+What is Data
+
+How you store information:
+Store in Mind
+Store in paper & copies
+Store in computers
+Store in file Systes (notepad etc)
+
+What could be Solution
+Databases - certain extend
+
+What is Databases
+Collection of information
+Example:
+Collection of Employees
+Collection of Sales Orders
+Collection of Products
+Collection of Transaction
+
+Databases Types:
+Relational/SQL Database
+Non Relational/No SQL Database
+
+SQL/Relational Database:
+Stores information in Tables
+Table is set of rows & Column
+Have Fixed Schema (same no of clumns and same type column) (structure of table0
+Examples
+Oracle
+MYSQL
+MYSQL SERVER
+POSTGRESS 
+Maria DB
+
+DBMS Software 
+
+N0-SQL/ Non Relational Database:
+Key Value
+Document (JSON,XML)
+Graphs
+Examples
+Mongo DB
+Cassendra
+
+Dabase Download:
+https://www.microsoft.com/en-in/sql-server/sql-server-downloads
+SQL Server 2022 Express
+Get the free edition, ideal for development and production for desktop, web, and small server applications.
+
+Download now
+
+SSMS:
+Sql Server Managemenet Studio
+
+Instal Server
+Connection String:
+Server=localhost\SQLEXPRESS;Database=master;Trusted_Connection=True;
+
+SQL Server Install Log folder
+C:\Program Files\Microsoft SQL Server\170\Setup Bootstrap\Log\20251124_155214
+Instalation Media Folder
+C:\SQL2025\Express_ENU
+
+Instalation Resource folder:
+C:\Program Files\Microsoft SQL Server\170\SSEI\Resources
+
+DESKTOP-U3MB3P7\SQLEXPRESS
+optional
+uncheck TLS certificate
+
